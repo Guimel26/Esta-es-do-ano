@@ -1,0 +1,24 @@
+// Função para determinar a estação do ano
+function determinarEstacao(mes) {
+    // Define as estações do ano
+    if (mes >= 3 && mes <= 5) {
+        return "Primavera";
+    } else if (mes >= 6 && mes <= 8) {
+        return "Verão";
+    } else if (mes >= 9 && mes <= 11) {
+        return "Outono";
+    } else if (mes == 12 || mes == 1 || mes == 2) {
+        return "Inverno";
+    } else {
+        return "Mês inválido! Por favor, insira um número entre 1 e 12.";
+    }
+}
+
+// Solicita o mês ao usuário
+const mes = parseInt(prompt("Digite o número do mês (1 a 12):"));
+
+// Chama a função para determinar a estação
+const estacao = determinarEstacao(mes);
+
+// Exibe o resultado
+alert(`A estação do mês ${mes} é: ${estacao}`);
